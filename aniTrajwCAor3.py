@@ -32,7 +32,7 @@ ax_pca = fig.add_subplot(gs[1, 0])  # Swapped: now bottom left
 
 # Static Backgrounds
 ax_traj.scatter(ftraj[:, 0], ftraj[:, 1], c='gray', alpha=0.05, s=2)
-ax_traj.set_title("Low-Dimensional Trajectory")
+ax_traj.set_title("Low-Dimensional Features")
 
 # Rolling Plot Artists
 line_traj, = ax_traj.plot([], [], 'k-', lw=1, alpha=0.6)
